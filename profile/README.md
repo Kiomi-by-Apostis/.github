@@ -6,7 +6,7 @@
 
 Ask anything. Research deeply. Build whatever you imagine.
 
-[Launch Kiomi](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Apostis](https://github.com/Apostis-Official) &nbsp;|&nbsp; [Contact](mailto:apostis@atomicmail.io)
+[Learn more](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Apostis](https://github.com/Apostis-Official) &nbsp;|&nbsp; [Contact](mailto:apostis@atomicmail.io)
 
 </div>
 
@@ -36,12 +36,6 @@ Kiomi is developed by [Apostis](https://apostisweb.vercel.app), a company buildi
 
 Each mode can run on a selected model, including NVIDIA Nemotron 3 Ultra, Poolside Laguna XS 2.1 and other open-source models.
 
-## Get Started
-
-1. Open [Kiomi by Apostis](https://apostisweb.vercel.app/kiomi).
-2. Pick a mode and a model.
-3. Start asking, researching or building.
-
 ## Repositories
 
 Public projects, tools and resources for Kiomi by Apostis will appear in this organization.
@@ -50,7 +44,7 @@ Public projects, tools and resources for Kiomi by Apostis will appear in this or
 
 | | |
 |---|---|
-| Kiomi by Apostis | [apostisweb.vercel.app/kiomi](https://apostisweb.vercel.app/kiomi) |
+| Kiomi landing page | [apostisweb.vercel.app/kiomi](https://apostisweb.vercel.app/kiomi) |
 | Apostis website | [apostisweb.vercel.app](https://apostisweb.vercel.app) |
 | Apostis on GitHub | [github.com/Apostis-Official](https://github.com/Apostis-Official) |
 | Contact | [apostis@atomicmail.io](mailto:apostis@atomicmail.io) |
