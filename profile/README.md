@@ -4,9 +4,7 @@
 
 **Your AI studio for chat, reasoning and agents.**
 
-Ask anything. Research deeply. Build whatever you imagine.
-
-[Learn more](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Apostis](https://github.com/Apostis-Official) &nbsp;|&nbsp; [Contact](mailto:apostis@atomicmail.io)
+[Landing Page](https://apostisofficial.vercel.app/kiomi) · [Apostis](https://apostisofficial.vercel.app) · [X](https://x.com/ApostisKiomi) · [Instagram](https://www.instagram.com/apostisofficial) · [Discord](https://discord.gg/JHV45D5Xq7)
 
 </div>
 
@@ -14,43 +12,42 @@ Ask anything. Research deeply. Build whatever you imagine.
 
 ## About Kiomi
 
-Kiomi Studio, known as **Kiomi by Apostis**, is an AI partner for research, creation and building. It answers what others won't, teaches what others dodge, and builds whatever you imagine. It is unfiltered where it matters most.
+Kiomi is an AI studio made by [Apostis](https://github.com/Apostis-Official). It brings chat, reasoning and agents together in one place, with unfiltered, uncensored answers and no needless restrictions.
 
-Kiomi is developed by [Apostis](https://apostisweb.vercel.app), a company building AI agents and digital products that are made to last.
+## What Kiomi does
 
-## What Kiomi Does
-
-| Capability | Description |
-|---|---|
-| Uncensored answers | No sanitized responses and no corporate hedging. Kiomi goes deep on controversial, uncomfortable and nuanced topics that other AIs refuse to touch. |
-| Deep reasoning | Heavy research and real analysis, favoring depth over speed. |
-| Application development | Full apps, sites, tools and projects, built collaboratively. |
-| Image generation and editing | Visuals created and edited from a prompt, with no restrictions and no watermarks. |
-| Writing and design | Drafting and design in a single workspace. |
-
-## Modes
-
-- **Thinking:** Extended reasoning for research and complex problems.
-- **Computer:** Agent-style work, where Kiomi carries out tasks and builds projects.
-- **Uncensored companion:** Open, unfiltered conversation.
-
-Each mode can run on a selected model, including NVIDIA Nemotron 3 Ultra, Poolside Laguna XS 2.1 and other open-source models.
-
-## Repositories
-
-Public projects, tools and resources for Kiomi by Apostis will appear in this organization.
+- **Unfiltered chat.** Direct, honest answers without heavy filtering.
+- **Reasoning.** Step-by-step thinking for harder problems.
+- **Deep research.** Detailed, thorough answers on any topic.
+- **Agents and tools.** Build and run AI agents to get work done.
+- **One studio.** Chat, research and building in a single workspace.
 
 ## Links
 
-| | |
+| Platform | Link |
 |---|---|
-| Kiomi landing page | [apostisweb.vercel.app/kiomi](https://apostisweb.vercel.app/kiomi) |
-| Apostis website | [apostisweb.vercel.app](https://apostisweb.vercel.app) |
-| Apostis on GitHub | [github.com/Apostis-Official](https://github.com/Apostis-Official) |
-| Contact | [apostis@atomicmail.io](mailto:apostis@atomicmail.io) |
+| Landing page | [apostisofficial.vercel.app/kiomi](https://apostisofficial.vercel.app/kiomi) |
+| Apostis website | [apostisofficial.vercel.app](https://apostisofficial.vercel.app) |
+| X | [@ApostisKiomi](https://x.com/ApostisKiomi) |
+| Instagram | [@apostisofficial](https://www.instagram.com/apostisofficial) |
+| Discord | [Join our server](https://discord.gg/JHV45D5Xq7) |
+| GitHub (Kiomi) | [Kiomi-by-Apostis](https://github.com/Kiomi-by-Apostis) |
+| GitHub (Apostis) | [Apostis-Official](https://github.com/Apostis-Official) |
+
+## Community
+
+- Join the [Discord](https://discord.gg/JHV45D5Xq7) for help, feedback and updates.
+- Follow [@ApostisKiomi](https://x.com/ApostisKiomi) for news and releases.
+- Open an issue in a repo to report bugs or suggest features.
+
+## Contact
+
+apostis@atomicmail.io
 
 ---
 
 <div align="center">
-<sub>Kiomi by Apostis · © Apostis. All rights reserved.</sub>
+
+Made by [Apostis](https://github.com/Apostis-Official) · © Apostis
+
 </div>
